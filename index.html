@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Recipe Finder</h1>
+    <hr>
+    <h2>Recipes</h2>
+    
+    <div class="recipe-container">
+        <!-- Recipe Card 1 -->
+        <div class="recipe-card" onclick="openPopup('spaghetti')">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&h=300&fit=crop" alt="Spaghetti Carbonara">
+            <div class="recipe-card-content">
+                <h2>Spaghetti Carbonara</h2>
+                <p>Classic Italian pasta with creamy egg sauce and bacon</p>
+            </div>
+        </div>
+
+        <!-- Recipe Card 2 -->
+        <div class="recipe-card" onclick="openPopup('tacos')">
+            <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400&h=300&fit=crop" alt="Tacos">
+            <div class="recipe-card-content">
+                <h2>Beef Tacos</h2>
+                <p>Delicious Mexican tacos with seasoned ground beef</p>
+            </div>
+        </div>
+
+        <!-- Recipe Card 3 -->
+        <div class="recipe-card" onclick="openPopup('pancakes')">
+            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&h=300&fit=crop" alt="Pancakes">
+            <div class="recipe-card-content">
+                <h2>Fluffy Pancakes</h2>
+                <p>Light and fluffy breakfast pancakes with syrup</p>
+            </div>
+        </div>
+
+        <!-- Recipe Card 4 -->
+        <div class="recipe-card" onclick="openPopup('salad')">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" alt="Caesar Salad">
+            <div class="recipe-card-content">
+                <h2>Caesar Salad</h2>
+                <p>Fresh romaine lettuce with classic Caesar dressing</p>
+            </div>
+        </div>
+
+        <!-- Recipe Card 5 -->
+        <div class="recipe-card" onclick="openPopup('burger')">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop" alt="Burger">
+            <div class="recipe-card-content">
+                <h2>Classic Burger</h2>
+                <p>Juicy beef burger with all the fixings</p>
+            </div>
+        </div>
+
+        <!-- Recipe Card 6 -->
+        <div class="recipe-card" onclick="openPopup('pizza')">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&h=300&fit=crop" alt="Pizza">
+            <div class="recipe-card-content">
+                <h2>Margherita Pizza</h2>
+                <p>Classic Italian pizza with tomato, mozzarella, and basil</p>
+            </div>
+        </div>
+
+        <!-- Recipe Card 7 -->
+        <div class="recipe-card" onclick="openPopup('stirfry')">
+            <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400&h=300&fit=crop" alt="Stir Fry">
+            <div class="recipe-card-content">
+                <h2>Chicken Stir Fry</h2>
+                <p>Quick and healthy Asian-style stir fry with vegetables</p>
+            </div>
+        </div>
+
+        <!-- Recipe Card 8 -->
+        <div class="recipe-card" onclick="openPopup('soup')">
+            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400&h=300&fit=crop" alt="Tomato Soup">
+            <div class="recipe-card-content">
+                <h2>Tomato Soup</h2>
+                <p>Creamy and comforting homemade tomato soup</p>
+            </div>
+        </div>
+
+        <!-- Recipe Card 9 -->
+        <div class="recipe-card" onclick="openPopup('cookies')">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400&h=300&fit=crop" alt="Chocolate Chip Cookies">
+            <div class="recipe-card-content">
+                <h2>Chocolate Chip Cookies</h2>
+                <p>Soft and chewy homemade chocolate chip cookies</p>
+            </div>
+        </div>
+
+        <!-- Recipe Card 10 -->
+        <div class="recipe-card" onclick="openPopup('pasta')">
+            <img src="https://images.unsplash.com/photo-1621510456681-2330135e5871?w=400&h=300&fit=crop" alt="Pesto Pasta">
+            <div class="recipe-card-content">
+                <h2>Pesto Pasta</h2>
+                <p>Fresh basil pesto tossed with perfectly cooked pasta</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup Overlay -->
+    <div class="popup-overlay" id="popupOverlay" onclick="closePopup()">
+        <div class="popup-content" onclick="event.stopPropagation()">
+            <span class="close-btn" onclick="closePopup()">&times;</span>
+            <div id="popupBody"></div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
